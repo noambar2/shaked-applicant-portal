@@ -11,7 +11,6 @@ import {
   Settings,
   User,
 } from "lucide-react";
-import shakedLogo from '../imports/shaked-logo.svg';
 import LearningsPage from './components/LearningsPage';
 import TasksAppointmentsPage from './components/TasksAppointmentsPage';
 import MyAppointmentsPage from './components/MyAppointmentsPage';
@@ -94,9 +93,6 @@ function useIsMobile() {
 
 // ── Inline assets ────────────────────────────────────────────────────────────
 
-function ShakedLogo({ className }: { className?: string }) {
-  return <img src={shakedLogo} alt="אוניברסיטת שקד" className={className} />;
-}
 
 function ProfileAvatar({ className }: { className?: string }) {
   return (
@@ -798,9 +794,8 @@ function Header({
   return (
     <header className="sticky top-0 z-50">
       <div className="hidden md:flex bg-[#122736] items-center justify-between px-10 py-1.5">
-        {/* Right: logo + main nav */}
+        {/* Right: main nav */}
         <div className="flex items-center gap-6 text-white text-[15px]">
-          <ShakedLogo className="h-[32px] pb-2" />
           <span className="flex items-center gap-1 cursor-pointer hover:opacity-80 transition-opacity">
             תהליך הקבלה <ChevronDown size={14} />
           </span>
@@ -907,7 +902,6 @@ function Header({
                 <Menu size={22} />
               )}
             </button>
-            <ShakedLogo className="h-[32px] pb-2" />
           </div>
           <div className="flex items-center gap-4">
             <Search size={17} />
