@@ -597,7 +597,7 @@ function StudyStartCard({
           <p className={`font-normal ${labelColor} text-[14px] sm:text-[15px] text-center w-full`}>
             ימים לפתיחת הלימודים
           </p>
-          <p className={`stat-number ${valueColor} text-[30px] sm:text-[34px] leading-none tracking-tight`}>
+          <p className={`stat-number ${valueColor} text-[24px] sm:text-[22px] leading-none tracking-tight`}>
             {days}
           </p>
           <p className={`${labelColor} text-[12px] sm:text-[13px] opacity-70 whitespace-nowrap`}>
