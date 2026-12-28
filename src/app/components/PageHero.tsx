@@ -19,7 +19,7 @@ interface Hero {
   position: string;
 }
 
-// עמודים שלא מופיעים כאן (שאלונים וצ'אט) מוצגים בלי hero
+// עמודים שלא מופיעים כאן (שאלונים, צ'אט, הורים ומלווים) מוצגים בלי hero
 const HEROES: Record<string, Hero> = {
   profile: {
     title: "שלום ישראלה",

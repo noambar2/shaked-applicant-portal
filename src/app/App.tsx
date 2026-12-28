@@ -62,6 +62,7 @@ import {
   type Parent,
   type Companion,
 } from './components/PersonalDetailsForms';
+import ParentsPage from './components/ParentsPage';
 
 type Page =
   | "profile"
@@ -74,7 +75,8 @@ type Page =
   | "dataChat"
   | "settings"
   | "messages"
-  | "inquiries";
+  | "inquiries"
+  | "parents";
 
 // ── Hooks ────────────────────────────────────────────────────────────────────
 
@@ -753,6 +755,7 @@ function Header({
   const [logoutOpen, setLogoutOpen] = useState(false);
 
   const navTabs = [
+    "הורים ומלווים",
     "הודעות",
     "פניות",
     "לומדות",
@@ -761,6 +764,7 @@ function Header({
     "אזור אישי",
   ];
   const tabToPage: Record<string, Page> = {
+    "הורים ומלווים": "parents",
     הודעות: "messages",
     פניות: "inquiries",
     לומדות: "learnings",
@@ -2117,6 +2121,8 @@ export default function App() {
           <InquiriesPage
             onNavigateHome={() => setPage("profile")}
           />
+        ) : page === "parents" ? (
+          <ParentsPage />
         ) : (
           <>
             <QualitySection
